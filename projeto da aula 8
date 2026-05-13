@@ -1,0 +1,16 @@
+/
+├── .github/          # Workflows de CI/CD e templates de Issue/PR
+├── src/              # Código fonte (lógica de negócio)
+├── tests/            # Testes unitários e de integração
+├── docs/             # Documentação aprofundada e diagramas
+├── public/           # Ativos estáticos (se houver frontend)
+├── .gitignore        # Essencial para não subir lixo (node_modules, .env)
+├── README.md         # Documentação principal
+└── LICENSE           # Fundamental para projetos open source
+
+
+# Clone o repositório
+git clone https://github.com/seu-usuario/projeto.git
+
+# Suba todo o ambiente (DB + API) com um comando
+docker-compose up -d
